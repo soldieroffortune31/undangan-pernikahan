@@ -10,10 +10,10 @@ app.use(express.urlencoded({ extended: true }));
 
 
 app.get("/", (req, res, next) => {
-    res.status(200).json({
-        code: 200,
-        message: "ok"
-    })
+  res.status(200).json({
+    code: 200,
+    message: "berhasil"
+  })
 })
 
 // Route Fallback 404
@@ -25,5 +25,5 @@ app.use((req, res, next) => {
 });
 
 app.listen(PORT, () => {
-    console.log(`Server berjalan di http://localhost:${PORT}`);
+  console.log(`Server berjalan di http://localhost:${PORT}`);
 })
